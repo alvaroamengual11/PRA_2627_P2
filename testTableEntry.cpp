@@ -4,6 +4,7 @@
 int main(){
     std::cout << std::boolalpha; // configuramos cout para mostrar true/false en lugar de 0/1.
 
+    // Crea entradas; e2 y e3 tienen la misma clave y distinto valor.
     TableEntry<int> e1("Catorze", 14);
     TableEntry<int> e2("Trenta-tres", 33);
     TableEntry<int> e3("Trenta-tres", 123);
@@ -14,6 +15,7 @@ int main(){
     
     std::cout << std::endl;
     
+    // Comprueba que las comparaciones dependen solo de la clave.
     std::cout << "e1 == e2 ? " << (e1 == e2) << std::endl;
     std::cout << "e1 != e2 ? " << (e1 != e2) << std::endl;
     std::cout << std::endl;

@@ -3,6 +3,7 @@
 
 int main()
 {
+    // Crea un arbol vacio y comprueba su tamano.
     std::cout << "Creating BSTree<int> bstree ..." << std::endl;
     BSTree<int> bstree = BSTree<int>();
     std::cout << std::endl; 
@@ -11,6 +12,7 @@ int main()
     std::cout << "cout << bstree: " << std::endl << bstree << std::endl;
     std::cout << std::endl; 
     
+    // Inserta valores y revisa el orden y el tamano tras cada insercion.
     std::cout << "bstree.insert(15)" << std::endl;
     std::cout << "-----------------" << std::endl;
     bstree.insert(15);
@@ -83,6 +85,7 @@ int main()
     std::cout << "cout << bstree: " << std::endl << bstree << std::endl;
     std::cout << std::endl; 
 
+    // Prueba busquedas correctas y errores de elementos repetidos o ausentes.
     try {
         bstree.search(0);
         std::cout << "bstree.search(0) => ERROR! It did not throw std::runtime_error... :(" << std::endl;
@@ -113,6 +116,7 @@ int main()
 
     std::cout << std::endl; 
 
+    // Prueba el borrado de una hoja y su reinsercion.
     std::cout << "bstree.remove(9)" << std::endl;
     std::cout << "----------------" << std::endl;
     bstree.remove(9);
@@ -127,6 +131,7 @@ int main()
     std::cout << std::endl; 
     std::cout << std::endl; 
 
+    // Prueba el borrado de un nodo con un hijo.
     std::cout << "bstree.remove(11)" << std::endl;
     std::cout << "-----------------" << std::endl;
     bstree.remove(11);
@@ -141,6 +146,7 @@ int main()
     std::cout << std::endl; 
     std::cout << std::endl; 
 
+    // Prueba el borrado de un nodo con dos hijos.
     std::cout << "bstree.remove(7)" << std::endl;
     std::cout << "----------------" << std::endl;
     bstree.remove(7);
@@ -155,6 +161,7 @@ int main()
     std::cout << std::endl; 
     std::cout << std::endl; 
 
+    // Prueba el borrado de la raiz y vuelve a insertarla.
     std::cout << "bstree.remove(15)" << std::endl;
     std::cout << "-----------------" << std::endl;
     bstree.remove(15);

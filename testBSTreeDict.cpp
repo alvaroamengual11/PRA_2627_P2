@@ -2,6 +2,7 @@
 #include<iostream>
 
 int main() {
+        // Crea un diccionario vacio y comprueba su estado inicial.
         std::cout << "Creating BSTreeDict<int> dict ..." << std::endl;
 	BSTreeDict<int> dict = BSTreeDict<int>();
 	std::cout << std::endl; 
@@ -10,6 +11,7 @@ int main() {
         std::cout << "cout << dict: " << std::endl << dict << std::endl;
 	std::cout << std::endl; 
 
+	// Inserta claves desordenadas para comprobar que el arbol las ordena.
 	std::cout << "dict.insert('c', 3) ..." << std::endl;
 	dict.insert("c", 3);
 	std::cout << "dict.insert('f', 6) ..." << std::endl;
@@ -26,11 +28,13 @@ int main() {
 
         std::cout << "cout << dict: " << std::endl << dict << std::endl;
 
+	// Prueba busqueda, acceso con [] y eliminacion.
 	std::cout << "dict.search('a'): " << dict.search("a") << std::endl;
 	std::cout << "dict['d']: " << dict["d"] << std::endl;
 	std::cout << "dict.remove('c'): " << dict.remove("c") << std::endl;
 	std::cout << std::endl; 
 	std::cout << std::endl << dict << std::endl;
+        // Comprueba los errores de duplicado y clave inexistente.
         try {
 		dict.insert("a", 44);
 		std::cout << "ERROR! dict.insert('a') did not throw std::runtime_error... :(" << std::endl;

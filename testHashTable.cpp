@@ -2,6 +2,7 @@
 #include "HashTable.h"
 
 int main() {
+    // Crea tres cubetas para probar tambien las colisiones entre claves.
     HashTable<int> dict = HashTable<int>(3);
 
     std::cout << dict << std::endl;
@@ -9,6 +10,7 @@ int main() {
     std::cout << "dict.entries(): " << dict.entries() << std::endl; 
     std::cout << std::endl; 
 
+    // Inserta seis entradas y muestra en que cubetas quedan.
     std::cout << "dict.insert('One', 1) ..." << std::endl;
     dict.insert("One", 1);
     std::cout << "dict.insert('Two', 2) ..." << std::endl;
@@ -25,6 +27,7 @@ int main() {
 
     std::cout << std::endl << dict << std::endl;
 
+    // Prueba la busqueda, el acceso con [] y el borrado.
     std::cout << "dict.search('One'): " << dict.search("One") << std::endl;
     std::cout << "dict['Four']: " << dict["Four"] << std::endl;
     std::cout << "dict.remove('Three'): " << dict.remove("Three") << std::endl;
@@ -32,6 +35,7 @@ int main() {
 
     std::cout << std::endl << dict << std::endl;
 
+    // Comprueba los errores de clave repetida y clave inexistente.
     try {
         dict.insert("One", 44);
         std::cout << "Oooops! dict.insert('One') did not throw std::runtime_error... :(" << std::endl;
